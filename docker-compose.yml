@@ -1,0 +1,86 @@
+x-app: &app
+  build: .
+  image: upsc-backend:local
+  environment: &env
+    DATABASE_URL: postgresql://upsc:${POSTGRES_PASSWORD:-localpass}@postgres:5432/upsc?connection_limit=8
+    REDIS_URL: redis://redis:6379
+    OLLAMA_URL: http://ollama:11434
+    MODEL: ${MODEL:-qwen2.5:3b}
+    EMBED_MODEL: ${EMBED_MODEL:-Xenova/paraphrase-multilingual-MiniLM-L12-v2}
+    MODEL_CACHE: /models
+    LIGHT: ${LIGHT:-false}
+    CONCURRENCY: ${CONCURRENCY:-2}
+    PRS_NONCOMMERCIAL: ${PRS_NONCOMMERCIAL:-false}
+    PIB_APPROVED: ${PIB_APPROVED:-false}
+    SCRAPE_CRON: "${SCRAPE_CRON:-0 */6 * * *}"
+    WEIGHTS: "${WEIGHTS:-35,20,15,10,10,10}"
+  volumes:
+    - models:/models
+  restart: unless-stopped
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: upsc
+      POSTGRES_DB: upsc
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-localpass}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "upsc"]
+      interval: 5s
+      retries: 15
+  redis:
+    image: redis:7-alpine
+    command: redis-server --appendonly yes --maxmemory-policy noeviction
+    volumes: [redisdata:/data]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 15
+  ollama:
+    image: ollama/ollama:latest
+    volumes: [ollama:/root/.ollama]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 15s
+      retries: 10
+  init:
+    <<: *app
+    restart: "no"
+    command: ["sh","-ec","node dist/scripts/keys.js /keys/runtime.env && pnpm exec prisma migrate deploy && node dist/prisma/seed.js"]
+    volumes: [keys:/keys]
+    depends_on:
+      postgres: {condition: service_healthy}
+  api:
+    <<: *app
+    command: ["node","--env-file=/keys/runtime.env","dist/apps/api/index.js"]
+    volumes: [keys:/keys:ro, models:/models]
+    environment:
+      <<: *env
+      API_KEY:
+      ADMIN_KEY:
+      ALLOWED_ORIGIN:
+    ports: ["127.0.0.1:${PORT:-3000}:3000"]
+    depends_on:
+      init: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://localhost:3000/health/ready').then(r=>process.exit(+!r.ok))"]
+      interval: 15s
+      retries: 10
+  worker:
+    <<: *app
+    command: ["node","dist/apps/worker/index.js"]
+    depends_on:
+      init: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+      ollama: {condition: service_started}
+volumes:
+  pgdata:
+  redisdata:
+  models:
+  ollama:
+  keys:

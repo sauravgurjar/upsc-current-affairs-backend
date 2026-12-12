@@ -1,0 +1,13 @@
+services:
+  postgres:
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a strong URL-safe database password}
+  api:
+    environment:
+      NODE_ENV: production
+      API_KEY: ${API_KEY:?Supply a unique API key}
+      ADMIN_KEY: ${ADMIN_KEY:?Supply a unique admin key}
+    security_opt: ["no-new-privileges:true"]
+  worker:
+    environment: {NODE_ENV: production}
+    security_opt: ["no-new-privileges:true"]

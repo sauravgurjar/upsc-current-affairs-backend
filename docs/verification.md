@@ -1,0 +1,7 @@
+# Local verification
+
+On 13 December 2026 IST the TypeScript build, ESLint, strict no-emit check and 19 Vitest tests passed using Node 22.16.0. Two migrations ran against a clean PostgreSQL 16 database with pgvector 0.8.1. A second seed retained 15 source records, 69 syllabus entries and three PYQs. Integration checks used a separate local Redis 7.4 instance, BullMQ, real vector SQL and Fastify injection. Test fixtures are synthetic. The first test run discovered compiled test copies as well as source files, causing a vector tie. Discovery now includes only tests written in TypeScript under tests/.
+
+Live checks were separate from the tests. Three ISRO articles reached publication in lightweight mode. PRS discovery and extraction passed an opt-in noncommercial smoke check. The PIB worker received 403 and the source is disabled. An ISRO PDF yielded 8,574 characters. Gemma 3 4B produced a validated bilingual MCQ and bilingual note on an ISRO article. One initial attempt hit 90 seconds. The second note completed with the worker timeout raised to 180 seconds. Hindi satellite launch retrieval ranked the SSLV release first on the three-article corpus after shortening embedding inputs. This is a functional smoke check only.
+
+Docker was unavailable. Compose YAML parsing and shell syntax checks passed. Container builds, backup recovery, long-running scheduler behavior, live Mains generation, complete RAG answers, default Qwen model quality, sustained throughput and the twelve unimplemented sources remain unverified.

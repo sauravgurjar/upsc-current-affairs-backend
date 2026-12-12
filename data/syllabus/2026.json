@@ -1,0 +1,1402 @@
+[
+  {
+    "paper": "Prelims",
+    "examStage": "Prelims",
+    "subject": "Current events",
+    "topic": "Current events of national and international importance.",
+    "subtopic": "Prelims-1",
+    "statement": "Current events of national and international importance.",
+    "keywords": [
+      "current",
+      "events",
+      "national",
+      "international",
+      "importance"
+    ]
+  },
+  {
+    "paper": "Prelims",
+    "examStage": "Prelims",
+    "subject": "History",
+    "topic": "History of India and Indian National Movement.",
+    "subtopic": "Prelims-2",
+    "statement": "History of India and Indian National Movement.",
+    "keywords": [
+      "history",
+      "national",
+      "movement"
+    ]
+  },
+  {
+    "paper": "Prelims",
+    "examStage": "Prelims",
+    "subject": "Geography",
+    "topic": "Indian and World Geography-Physical",
+    "subtopic": "Prelims-3",
+    "statement": "Indian and World Geography-Physical, Social, Economic Geography of India and the World.",
+    "keywords": [
+      "geography",
+      "world",
+      "physical",
+      "social",
+      "economic"
+    ]
+  },
+  {
+    "paper": "Prelims",
+    "examStage": "Prelims",
+    "subject": "Polity",
+    "topic": "Indian Polity and Governance-Constitution",
+    "subtopic": "Prelims-4",
+    "statement": "Indian Polity and Governance-Constitution, Political System, Panchayati Raj, Public Policy, Rights Issues, etc.",
+    "keywords": [
+      "polity",
+      "governance",
+      "constitution",
+      "political",
+      "system",
+      "panchayati",
+      "public",
+      "policy",
+      "rights"
+    ]
+  },
+  {
+    "paper": "Prelims",
+    "examStage": "Prelims",
+    "subject": "Economy",
+    "topic": "Economic and Social Development-Sustainable Development",
+    "subtopic": "Prelims-5",
+    "statement": "Economic and Social Development-Sustainable Development, Poverty, Inclusion, Demographics, Social Sector Initiatives, etc.",
+    "keywords": [
+      "economy",
+      "economic",
+      "social",
+      "development",
+      "sustainable",
+      "poverty",
+      "inclusion",
+      "demographics",
+      "sector",
+      "initiatives"
+    ]
+  },
+  {
+    "paper": "Prelims",
+    "examStage": "Prelims",
+    "subject": "Environment",
+    "topic": "General issues on Environmental ecology",
+    "subtopic": "Prelims-6",
+    "statement": "General issues on Environmental ecology, Bio-diversity and Climate Change - that do not require subject specialization.",
+    "keywords": [
+      "environment",
+      "general",
+      "environmental",
+      "ecology",
+      "diversity",
+      "climate",
+      "change",
+      "require",
+      "subject",
+      "specialization"
+    ]
+  },
+  {
+    "paper": "Prelims",
+    "examStage": "Prelims",
+    "subject": "Science",
+    "topic": "General Science.",
+    "subtopic": "Prelims-7",
+    "statement": "General Science.",
+    "keywords": [
+      "science",
+      "general"
+    ]
+  },
+  {
+    "paper": "GS1",
+    "examStage": "Mains",
+    "subject": "Culture",
+    "topic": "Indian culture will cover the salient aspects of",
+    "subtopic": "GS1-1",
+    "statement": "Indian culture will cover the salient aspects of Art Forms, literature and Architecture from ancient to modern times.",
+    "keywords": [
+      "culture",
+      "cover",
+      "salient",
+      "aspects",
+      "forms",
+      "literature",
+      "architecture",
+      "ancient",
+      "modern",
+      "times"
+    ]
+  },
+  {
+    "paper": "GS1",
+    "examStage": "Mains",
+    "subject": "Indian History",
+    "topic": "Modern Indian history from about the middle of",
+    "subtopic": "GS1-2",
+    "statement": "Modern Indian history from about the middle of the eighteenth century until the present- significant events, personalities, issues.",
+    "keywords": [
+      "history",
+      "modern",
+      "middle",
+      "eighteenth",
+      "century",
+      "until",
+      "present",
+      "significant",
+      "events",
+      "personalities"
+    ]
+  },
+  {
+    "paper": "GS1",
+    "examStage": "Mains",
+    "subject": "Indian History",
+    "topic": "The Freedom Struggle ",
+    "subtopic": "GS1-3",
+    "statement": "The Freedom Struggle — its various stages and important contributors/contributions from different parts of the country.",
+    "keywords": [
+      "history",
+      "freedom",
+      "struggle",
+      "stages",
+      "important",
+      "contributors",
+      "contributions",
+      "different",
+      "parts",
+      "country"
+    ]
+  },
+  {
+    "paper": "GS1",
+    "examStage": "Mains",
+    "subject": "Indian History",
+    "topic": "Post-independence consolidation and reorganization within the country.",
+    "subtopic": "GS1-4",
+    "statement": "Post-independence consolidation and reorganization within the country.",
+    "keywords": [
+      "history",
+      "independence",
+      "consolidation",
+      "reorganization",
+      "within",
+      "country"
+    ]
+  },
+  {
+    "paper": "GS1",
+    "examStage": "Mains",
+    "subject": "World History",
+    "topic": "History of the world will include events from",
+    "subtopic": "GS1-5",
+    "statement": "History of the world will include events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.— their forms and effect on the society.",
+    "keywords": [
+      "world",
+      "history",
+      "include",
+      "events",
+      "century",
+      "industrial",
+      "revolution",
+      "redrawal",
+      "national",
+      "boundaries",
+      "colonization",
+      "decolonization",
+      "political",
+      "philosophies",
+      "communism",
+      "capitalism",
+      "socialism",
+      "forms",
+      "effect",
+      "society"
+    ]
+  },
+  {
+    "paper": "GS1",
+    "examStage": "Mains",
+    "subject": "Indian Society",
+    "topic": "Salient features of Indian Society",
+    "subtopic": "GS1-6",
+    "statement": "Salient features of Indian Society, Diversity of India.",
+    "keywords": [
+      "society",
+      "salient",
+      "features",
+      "diversity"
+    ]
+  },
+  {
+    "paper": "GS1",
+    "examStage": "Mains",
+    "subject": "Indian Society",
+    "topic": "Role of women and women’s organization",
+    "subtopic": "GS1-7",
+    "statement": "Role of women and women’s organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies.",
+    "keywords": [
+      "society",
+      "women",
+      "organization",
+      "population",
+      "associated",
+      "poverty",
+      "developmental",
+      "urbanization",
+      "problems",
+      "remedies"
+    ]
+  },
+  {
+    "paper": "GS1",
+    "examStage": "Mains",
+    "subject": "Indian Society",
+    "topic": "Effects of globalization on Indian society.",
+    "subtopic": "GS1-8",
+    "statement": "Effects of globalization on Indian society.",
+    "keywords": [
+      "society",
+      "effects",
+      "globalization"
+    ]
+  },
+  {
+    "paper": "GS1",
+    "examStage": "Mains",
+    "subject": "Indian Society",
+    "topic": "Social empowerment",
+    "subtopic": "GS1-9",
+    "statement": "Social empowerment, communalism, regionalism & secularism.",
+    "keywords": [
+      "society",
+      "social",
+      "empowerment",
+      "communalism",
+      "regionalism",
+      "secularism"
+    ]
+  },
+  {
+    "paper": "GS1",
+    "examStage": "Mains",
+    "subject": "Geography",
+    "topic": "Salient features of world’s physical geography.",
+    "subtopic": "GS1-10",
+    "statement": "Salient features of world’s physical geography.",
+    "keywords": [
+      "geography",
+      "salient",
+      "features",
+      "world",
+      "physical"
+    ]
+  },
+  {
+    "paper": "GS1",
+    "examStage": "Mains",
+    "subject": "Geography",
+    "topic": "Distribution of key natural resources across the world",
+    "subtopic": "GS1-11",
+    "statement": "Distribution of key natural resources across the world (including South Asia and the Indian sub- continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India).",
+    "keywords": [
+      "geography",
+      "distribution",
+      "natural",
+      "resources",
+      "across",
+      "world",
+      "south",
+      "continent",
+      "factors",
+      "responsible",
+      "location",
+      "primary",
+      "secondary",
+      "tertiary",
+      "sector",
+      "industries",
+      "parts"
+    ]
+  },
+  {
+    "paper": "GS1",
+    "examStage": "Mains",
+    "subject": "Geography",
+    "topic": "Important Geophysical phenomena such as earthquakes",
+    "subtopic": "GS1-12",
+    "statement": "Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location-changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes.",
+    "keywords": [
+      "geography",
+      "important",
+      "geophysical",
+      "phenomena",
+      "earthquakes",
+      "tsunami",
+      "volcanic",
+      "activity",
+      "cyclone",
+      "geographical",
+      "features",
+      "location",
+      "changes",
+      "critical",
+      "water",
+      "bodies",
+      "flora",
+      "fauna",
+      "effects"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Constitution",
+    "topic": "Indian Constitution",
+    "subtopic": "GS2-1",
+    "statement": "Indian Constitution—historical underpinnings, evolution, features, amendments, significant provisions and basic structure.",
+    "keywords": [
+      "constitution",
+      "historical",
+      "underpinnings",
+      "evolution",
+      "features",
+      "amendments",
+      "significant",
+      "provisions",
+      "basic",
+      "structure"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Polity",
+    "topic": "Functions and responsibilities of the Union and the",
+    "subtopic": "GS2-2",
+    "statement": "Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein.",
+    "keywords": [
+      "polity",
+      "functions",
+      "responsibilities",
+      "union",
+      "states",
+      "challenges",
+      "pertaining",
+      "federal",
+      "structure",
+      "devolution",
+      "powers",
+      "finances",
+      "local",
+      "levels",
+      "therein"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Polity",
+    "topic": "Separation of powers between various organs dispute redressal",
+    "subtopic": "GS2-3",
+    "statement": "Separation of powers between various organs dispute redressal mechanisms and institutions.",
+    "keywords": [
+      "polity",
+      "separation",
+      "powers",
+      "between",
+      "organs",
+      "dispute",
+      "redressal",
+      "mechanisms",
+      "institutions"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Constitution",
+    "topic": "Comparison of the Indian constitutional scheme with that",
+    "subtopic": "GS2-4",
+    "statement": "Comparison of the Indian constitutional scheme with that of other countries.",
+    "keywords": [
+      "constitution",
+      "comparison",
+      "constitutional",
+      "scheme",
+      "countries"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Polity",
+    "topic": "Parliament and State legislatures",
+    "subtopic": "GS2-5",
+    "statement": "Parliament and State legislatures—structure, functioning, conduct of business, powers & privileges and issues arising out of these.",
+    "keywords": [
+      "polity",
+      "parliament",
+      "state",
+      "legislatures",
+      "structure",
+      "functioning",
+      "conduct",
+      "business",
+      "powers",
+      "privileges",
+      "arising",
+      "these"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Polity",
+    "topic": "Structure",
+    "subtopic": "GS2-6",
+    "statement": "Structure, organization and functioning of the Executive and the Judiciary—Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity.",
+    "keywords": [
+      "polity",
+      "structure",
+      "organization",
+      "functioning",
+      "executive",
+      "judiciary",
+      "ministries",
+      "departments",
+      "government",
+      "pressure",
+      "groups",
+      "formal",
+      "informal",
+      "associations"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Polity",
+    "topic": "Salient features of the Representation of People’s Act.",
+    "subtopic": "GS2-7",
+    "statement": "Salient features of the Representation of People’s Act.",
+    "keywords": [
+      "polity",
+      "salient",
+      "features",
+      "representation",
+      "people"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Constitution",
+    "topic": "Appointment to various Constitutional posts",
+    "subtopic": "GS2-8",
+    "statement": "Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies.",
+    "keywords": [
+      "constitution",
+      "appointment",
+      "constitutional",
+      "posts",
+      "powers",
+      "functions",
+      "responsibilities",
+      "bodies"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Polity",
+    "topic": "Statutory",
+    "subtopic": "GS2-9",
+    "statement": "Statutory, regulatory and various quasi-judicial bodies.",
+    "keywords": [
+      "polity",
+      "statutory",
+      "regulatory",
+      "quasi",
+      "judicial",
+      "bodies"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Governance",
+    "topic": "Government policies and interventions for development in various",
+    "subtopic": "GS2-10",
+    "statement": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
+    "keywords": [
+      "governance",
+      "government",
+      "policies",
+      "interventions",
+      "development",
+      "sectors",
+      "arising",
+      "design",
+      "implementation"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Governance",
+    "topic": "Development processes and the development industry ",
+    "subtopic": "GS2-11",
+    "statement": "Development processes and the development industry —the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders.",
+    "keywords": [
+      "governance",
+      "development",
+      "processes",
+      "industry",
+      "groups",
+      "associations",
+      "donors",
+      "charities",
+      "institutional",
+      "stakeholders"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Social Justice",
+    "topic": "Welfare schemes for vulnerable sections of the population",
+    "subtopic": "GS2-12",
+    "statement": "Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections.",
+    "keywords": [
+      "social",
+      "justice",
+      "welfare",
+      "schemes",
+      "vulnerable",
+      "sections",
+      "population",
+      "centre",
+      "states",
+      "performance",
+      "these",
+      "mechanisms",
+      "institutions",
+      "bodies",
+      "constituted",
+      "protection",
+      "betterment"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Social Justice",
+    "topic": "Issues relating to development and management of Social",
+    "subtopic": "GS2-13",
+    "statement": "Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources.",
+    "keywords": [
+      "social",
+      "justice",
+      "relating",
+      "development",
+      "management",
+      "sector",
+      "services",
+      "health",
+      "education",
+      "human",
+      "resources"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Social Justice",
+    "topic": "Issues relating to poverty and hunger.",
+    "subtopic": "GS2-14",
+    "statement": "Issues relating to poverty and hunger.",
+    "keywords": [
+      "social",
+      "justice",
+      "relating",
+      "poverty",
+      "hunger"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Governance",
+    "topic": "Important aspects of governance",
+    "subtopic": "GS2-15",
+    "statement": "Important aspects of governance, transparency and accountability, e-governance- applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures.",
+    "keywords": [
+      "governance",
+      "important",
+      "aspects",
+      "transparency",
+      "accountability",
+      "applications",
+      "models",
+      "successes",
+      "limitations",
+      "potential",
+      "citizens",
+      "charters",
+      "institutional",
+      "measures"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "Governance",
+    "topic": "Role of civil services in a democracy.",
+    "subtopic": "GS2-16",
+    "statement": "Role of civil services in a democracy.",
+    "keywords": [
+      "governance",
+      "civil",
+      "services",
+      "democracy"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "International Relations",
+    "topic": "India and its neighborhood- relations.",
+    "subtopic": "GS2-17",
+    "statement": "India and its neighborhood- relations.",
+    "keywords": [
+      "international",
+      "relations",
+      "neighborhood"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "International Relations",
+    "topic": "Bilateral",
+    "subtopic": "GS2-18",
+    "statement": "Bilateral, regional and global groupings and agreements involving India and/or affecting India’s interests.",
+    "keywords": [
+      "international",
+      "relations",
+      "bilateral",
+      "regional",
+      "global",
+      "groupings",
+      "agreements",
+      "involving",
+      "affecting",
+      "interests"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "International Relations",
+    "topic": "Effect of policies and politics of developed and",
+    "subtopic": "GS2-19",
+    "statement": "Effect of policies and politics of developed and developing countries on India’s interests, Indian diaspora.",
+    "keywords": [
+      "international",
+      "relations",
+      "effect",
+      "policies",
+      "politics",
+      "developed",
+      "developing",
+      "countries",
+      "interests",
+      "diaspora"
+    ]
+  },
+  {
+    "paper": "GS2",
+    "examStage": "Mains",
+    "subject": "International Relations",
+    "topic": "Important International institutions",
+    "subtopic": "GS2-20",
+    "statement": "Important International institutions, agencies and fora- their structure, mandate.",
+    "keywords": [
+      "international",
+      "relations",
+      "important",
+      "institutions",
+      "agencies",
+      "structure",
+      "mandate"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Economy",
+    "topic": "Indian Economy and issues relating to planning",
+    "subtopic": "GS3-1",
+    "statement": "Indian Economy and issues relating to planning, mobilization, of resources, growth, development and employment.",
+    "keywords": [
+      "economy",
+      "relating",
+      "planning",
+      "mobilization",
+      "resources",
+      "growth",
+      "development",
+      "employment"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Economy",
+    "topic": "Inclusive growth and issues arising from it.",
+    "subtopic": "GS3-2",
+    "statement": "Inclusive growth and issues arising from it.",
+    "keywords": [
+      "economy",
+      "inclusive",
+      "growth",
+      "arising"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Economy",
+    "topic": "Government Budgeting.",
+    "subtopic": "GS3-3",
+    "statement": "Government Budgeting.",
+    "keywords": [
+      "economy",
+      "government",
+      "budgeting"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Agriculture",
+    "topic": "Major crops-cropping patterns in various parts of the",
+    "subtopic": "GS3-4",
+    "statement": "Major crops-cropping patterns in various parts of the country, - different types of irrigation and irrigation systems storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers.",
+    "keywords": [
+      "agriculture",
+      "major",
+      "crops",
+      "cropping",
+      "patterns",
+      "parts",
+      "country",
+      "different",
+      "types",
+      "irrigation",
+      "systems",
+      "storage",
+      "transport",
+      "marketing",
+      "agricultural",
+      "produce",
+      "related",
+      "constraints",
+      "technology",
+      "farmers"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Agriculture",
+    "topic": "Issues related to direct and indirect farm subsidies",
+    "subtopic": "GS3-5",
+    "statement": "Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System- objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing.",
+    "keywords": [
+      "agriculture",
+      "related",
+      "direct",
+      "indirect",
+      "subsidies",
+      "minimum",
+      "support",
+      "prices",
+      "public",
+      "distribution",
+      "system",
+      "objectives",
+      "functioning",
+      "limitations",
+      "revamping",
+      "buffer",
+      "stocks",
+      "security",
+      "technology",
+      "missions",
+      "economics",
+      "animal",
+      "rearing"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Agriculture",
+    "topic": "Food processing and related industries in India- scope’",
+    "subtopic": "GS3-6",
+    "statement": "Food processing and related industries in India- scope’ and significance, location, upstream and downstream requirements, supply chain management.",
+    "keywords": [
+      "agriculture",
+      "processing",
+      "related",
+      "industries",
+      "scope",
+      "significance",
+      "location",
+      "upstream",
+      "downstream",
+      "requirements",
+      "supply",
+      "chain",
+      "management"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Agriculture",
+    "topic": "Land reforms in India.",
+    "subtopic": "GS3-7",
+    "statement": "Land reforms in India.",
+    "keywords": [
+      "agriculture",
+      "reforms"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Economy",
+    "topic": "Effects of liberalization on the economy",
+    "subtopic": "GS3-8",
+    "statement": "Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth.",
+    "keywords": [
+      "economy",
+      "effects",
+      "liberalization",
+      "changes",
+      "industrial",
+      "policy",
+      "growth"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Economy",
+    "topic": "Infrastructure",
+    "subtopic": "GS3-9",
+    "statement": "Infrastructure: Energy, Ports, Roads, Airports, Railways etc.",
+    "keywords": [
+      "economy",
+      "infrastructure",
+      "energy",
+      "ports",
+      "roads",
+      "airports",
+      "railways"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Economy",
+    "topic": "Investment models.",
+    "subtopic": "GS3-10",
+    "statement": "Investment models.",
+    "keywords": [
+      "economy",
+      "investment",
+      "models"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Science and Technology",
+    "topic": "Science and Technology- developments and their applications and",
+    "subtopic": "GS3-11",
+    "statement": "Science and Technology- developments and their applications and effects in everyday life.",
+    "keywords": [
+      "science",
+      "technology",
+      "developments",
+      "applications",
+      "effects",
+      "everyday"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Science and Technology",
+    "topic": "Achievements of Indians in science & technology; indigenization",
+    "subtopic": "GS3-12",
+    "statement": "Achievements of Indians in science & technology; indigenization of technology and developing new technology.",
+    "keywords": [
+      "science",
+      "technology",
+      "achievements",
+      "indians",
+      "indigenization",
+      "developing"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Science and Technology",
+    "topic": "Awareness in the fields of IT",
+    "subtopic": "GS3-13",
+    "statement": "Awareness in the fields of IT, Space, Computers, robotics, nano-technology, bio-technology and issues relating to intellectual property rights.",
+    "keywords": [
+      "science",
+      "technology",
+      "awareness",
+      "fields",
+      "space",
+      "computers",
+      "robotics",
+      "relating",
+      "intellectual",
+      "property",
+      "rights"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Environment",
+    "topic": "Conservation",
+    "subtopic": "GS3-14",
+    "statement": "Conservation, environmental pollution and degradation, environmental impact assessment.",
+    "keywords": [
+      "environment",
+      "conservation",
+      "environmental",
+      "pollution",
+      "degradation",
+      "impact",
+      "assessment"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Disaster Management",
+    "topic": "Disaster and disaster management.",
+    "subtopic": "GS3-15",
+    "statement": "Disaster and disaster management.",
+    "keywords": [
+      "disaster",
+      "management"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Internal Security",
+    "topic": "Linkages between development and spread of extremism.",
+    "subtopic": "GS3-16",
+    "statement": "Linkages between development and spread of extremism.",
+    "keywords": [
+      "internal",
+      "security",
+      "linkages",
+      "between",
+      "development",
+      "spread",
+      "extremism"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Internal Security",
+    "topic": "Role of external state and non-state actors in",
+    "subtopic": "GS3-17",
+    "statement": "Role of external state and non-state actors in creating challenges to internal security.",
+    "keywords": [
+      "internal",
+      "security",
+      "external",
+      "state",
+      "actors",
+      "creating",
+      "challenges"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Internal Security",
+    "topic": "Challenges to internal security through communication networks",
+    "subtopic": "GS3-18",
+    "statement": "Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention.",
+    "keywords": [
+      "internal",
+      "security",
+      "challenges",
+      "through",
+      "communication",
+      "networks",
+      "media",
+      "social",
+      "networking",
+      "sites",
+      "basics",
+      "cyber",
+      "money",
+      "laundering",
+      "prevention"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Internal Security",
+    "topic": "Security challenges and their management in border areas",
+    "subtopic": "GS3-19",
+    "statement": "Security challenges and their management in border areas - linkages of organized crime with terrorism.",
+    "keywords": [
+      "internal",
+      "security",
+      "challenges",
+      "management",
+      "border",
+      "areas",
+      "linkages",
+      "organized",
+      "crime",
+      "terrorism"
+    ]
+  },
+  {
+    "paper": "GS3",
+    "examStage": "Mains",
+    "subject": "Internal Security",
+    "topic": "Various Security forces and agencies and their mandate.",
+    "subtopic": "GS3-20",
+    "statement": "Various Security forces and agencies and their mandate.",
+    "keywords": [
+      "internal",
+      "security",
+      "forces",
+      "agencies",
+      "mandate"
+    ]
+  },
+  {
+    "paper": "GS4",
+    "examStage": "Mains",
+    "subject": "Ethics",
+    "topic": "Ethics and Human Interface",
+    "subtopic": "GS4-1",
+    "statement": "Ethics and Human Interface: Essence, determinants and consequences of Ethics in-human actions; dimensions of ethics; ethics - in private and public relationships. Human Values - lessons from the lives and teachings of great leaders, reformers and administrators; role of family society and educational institutions in inculcating values.",
+    "keywords": [
+      "ethics",
+      "human",
+      "interface",
+      "essence",
+      "determinants",
+      "consequences",
+      "actions",
+      "dimensions",
+      "private",
+      "public",
+      "relationships",
+      "values",
+      "lessons",
+      "lives",
+      "teachings",
+      "great",
+      "leaders",
+      "reformers",
+      "administrators",
+      "family",
+      "society",
+      "educational",
+      "institutions",
+      "inculcating"
+    ]
+  },
+  {
+    "paper": "GS4",
+    "examStage": "Mains",
+    "subject": "Ethics",
+    "topic": "Attitude",
+    "subtopic": "GS4-2",
+    "statement": "Attitude: content, structure, function; its influence and relation with thought and behaviour; moral and political attitudes; social influence and persuasion.",
+    "keywords": [
+      "ethics",
+      "attitude",
+      "content",
+      "structure",
+      "function",
+      "influence",
+      "relation",
+      "thought",
+      "behaviour",
+      "moral",
+      "political",
+      "attitudes",
+      "social",
+      "persuasion"
+    ]
+  },
+  {
+    "paper": "GS4",
+    "examStage": "Mains",
+    "subject": "Aptitude",
+    "topic": "Aptitude and foundational values for Civil Service",
+    "subtopic": "GS4-3",
+    "statement": "Aptitude and foundational values for Civil Service, integrity, impartiality and non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion towards the weaker-sections.",
+    "keywords": [
+      "aptitude",
+      "foundational",
+      "values",
+      "civil",
+      "service",
+      "integrity",
+      "impartiality",
+      "partisanship",
+      "objectivity",
+      "dedication",
+      "public",
+      "empathy",
+      "tolerance",
+      "compassion",
+      "towards",
+      "weaker",
+      "sections"
+    ]
+  },
+  {
+    "paper": "GS4",
+    "examStage": "Mains",
+    "subject": "Emotional Intelligence",
+    "topic": "Emotional intelligence-concepts",
+    "subtopic": "GS4-4",
+    "statement": "Emotional intelligence-concepts, and their utilities and application in administration and governance.",
+    "keywords": [
+      "emotional",
+      "intelligence",
+      "concepts",
+      "utilities",
+      "application",
+      "administration",
+      "governance"
+    ]
+  },
+  {
+    "paper": "GS4",
+    "examStage": "Mains",
+    "subject": "Ethics",
+    "topic": "Contributions of moral thinkers and philosophers from India",
+    "subtopic": "GS4-5",
+    "statement": "Contributions of moral thinkers and philosophers from India and world.",
+    "keywords": [
+      "ethics",
+      "contributions",
+      "moral",
+      "thinkers",
+      "philosophers",
+      "world"
+    ]
+  },
+  {
+    "paper": "GS4",
+    "examStage": "Mains",
+    "subject": "Public Service Values",
+    "topic": "Public/Civil service values and Ethics in Public administration",
+    "subtopic": "GS4-6",
+    "statement": "Public/Civil service values and Ethics in Public administration: Status and problems; ethical concerns and dilemmas in government and private institutions; laws, rules, regulations and conscience as sources of ethical guidance; accountability and ethical governance; strengthening of ethical and moral values in governance; ethical issues in international relations and funding; corporate governance.",
+    "keywords": [
+      "public",
+      "service",
+      "values",
+      "civil",
+      "ethics",
+      "administration",
+      "status",
+      "problems",
+      "ethical",
+      "concerns",
+      "dilemmas",
+      "government",
+      "private",
+      "institutions",
+      "rules",
+      "regulations",
+      "conscience",
+      "sources",
+      "guidance",
+      "accountability",
+      "governance",
+      "strengthening",
+      "moral",
+      "international",
+      "relations",
+      "funding",
+      "corporate"
+    ]
+  },
+  {
+    "paper": "GS4",
+    "examStage": "Mains",
+    "subject": "Integrity",
+    "topic": "Probity in Governance",
+    "subtopic": "GS4-7",
+    "statement": "Probity in Governance: Concept of public service; Philosophical basis of governance and probity; Information sharing and transparency in government, Right to Information, Codes of Ethics, Codes of Conduct, Citizen’s Charters, Work culture, Quality of service delivery, Utilization of public funds, challenges of corruption.",
+    "keywords": [
+      "integrity",
+      "probity",
+      "governance",
+      "concept",
+      "public",
+      "service",
+      "philosophical",
+      "basis",
+      "information",
+      "sharing",
+      "transparency",
+      "government",
+      "right",
+      "codes",
+      "ethics",
+      "conduct",
+      "citizen",
+      "charters",
+      "culture",
+      "quality",
+      "delivery",
+      "utilization",
+      "funds",
+      "challenges",
+      "corruption"
+    ]
+  },
+  {
+    "paper": "GS4",
+    "examStage": "Mains",
+    "subject": "Ethical Case Studies",
+    "topic": "Case Studies on above issues.",
+    "subtopic": "GS4-8",
+    "statement": "Case Studies on above issues.",
+    "keywords": [
+      "ethical",
+      "studies",
+      "above"
+    ]
+  },
+  {
+    "paper": "Essay",
+    "examStage": "Mains",
+    "subject": "Essay",
+    "topic": "Essay",
+    "subtopic": "Essay-1",
+    "statement": "Essay: Candidates may be required to write essays on multiple topics. They will be expected to keep closely to the subject of the essay to arrange their ideas in orderly fashion, and to write concisely. Credit will be given for effective and exact expression.",
+    "keywords": [
+      "essay",
+      "candidates",
+      "required",
+      "write",
+      "essays",
+      "multiple",
+      "topics",
+      "expected",
+      "closely",
+      "subject",
+      "arrange",
+      "ideas",
+      "orderly",
+      "fashion",
+      "concisely",
+      "credit",
+      "given",
+      "effective",
+      "exact",
+      "expression"
+    ]
+  },
+  {
+    "paper": "Interview",
+    "examStage": "Interview",
+    "subject": "Personality",
+    "topic": "The candidate will be interviewed by a Board",
+    "subtopic": "Interview-1",
+    "statement": "The candidate will be interviewed by a Board who will have before them a record of the candidate’s career. The candidate will be asked questions on matters of general interest. The object of the Interview/Personality Test is to assess the personal suitability of the candidate for a career in public service by a Board of competent and unbiased observers. The Interview/Personality Test is intended to judge the mental calibre of a candidate. In broad terms this is really an assessment of not only intellectual qualities but also social traits and interest in current affairs. Some of the qualities to be judged are mental alertness, critical powers of assimilation, clear and logical exposition, balance of judgement, variety and depth of interest, ability for social cohesion and leadership, intellectual and moral integrity.",
+    "keywords": [
+      "personality",
+      "candidate",
+      "interviewed",
+      "board",
+      "before",
+      "record",
+      "career",
+      "asked",
+      "questions",
+      "matters",
+      "general",
+      "interest",
+      "object",
+      "interview",
+      "assess",
+      "personal",
+      "suitability",
+      "public",
+      "service",
+      "competent",
+      "unbiased",
+      "observers",
+      "intended",
+      "judge",
+      "mental",
+      "calibre",
+      "broad",
+      "terms",
+      "really",
+      "assessment",
+      "intellectual",
+      "qualities",
+      "social",
+      "traits",
+      "current",
+      "affairs",
+      "judged",
+      "alertness",
+      "critical",
+      "powers",
+      "assimilation",
+      "clear",
+      "logical",
+      "exposition",
+      "balance",
+      "judgement",
+      "variety",
+      "depth",
+      "ability",
+      "cohesion",
+      "leadership",
+      "moral",
+      "integrity"
+    ]
+  }
+]

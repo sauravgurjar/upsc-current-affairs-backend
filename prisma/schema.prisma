@@ -1,0 +1,368 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Source {
+  id                  String               @id @default(uuid()) @db.Uuid
+  createdAt           DateTime             @default(now())
+  updatedAt           DateTime             @updatedAt
+  slug                String               @unique
+  url                 String
+  enabled             Boolean              @default(false)
+  sourceConfiguration SourceConfiguration?
+  scraperCheckpoint   ScraperCheckpoint?
+  scrapingJob         ScrapingJob[]
+  scrapingLog         ScrapingLog[]
+  article             Article[]
+
+  @@map("sources")
+}
+
+model SourceConfiguration {
+  id        String   @id @default(uuid()) @db.Uuid
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  sourceId  String   @unique @db.Uuid
+  source    Source   @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  settings  Json
+
+  @@map("source_configurations")
+}
+
+model ScraperCheckpoint {
+  id        String   @id @default(uuid()) @db.Uuid
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  sourceId  String   @unique @db.Uuid
+  source    Source   @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  through   DateTime
+
+  @@map("scraper_checkpoints")
+}
+
+model ScrapingJob {
+  id        String   @id @default(uuid()) @db.Uuid
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  sourceId  String   @db.Uuid
+  source    Source   @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  run       String   @unique
+  status    String
+
+  @@index([sourceId])
+  @@map("scraping_jobs")
+}
+
+model ScrapingLog {
+  id        String   @id @default(uuid()) @db.Uuid
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  sourceId  String   @db.Uuid
+  source    Source   @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  message   String
+
+  @@index([sourceId])
+  @@map("scraping_logs")
+}
+
+model NewsCluster {
+  id                 String               @id @default(uuid()) @db.Uuid
+  createdAt          DateTime             @default(now())
+  updatedAt          DateTime             @updatedAt
+  key                String               @unique
+  first              DateTime
+  last               DateTime
+  newsClusterArticle NewsClusterArticle[]
+
+  @@map("news_clusters")
+}
+
+model Article {
+  id                     String                   @id @default(uuid()) @db.Uuid
+  createdAt              DateTime                 @default(now())
+  updatedAt              DateTime                 @updatedAt
+  sourceId               String                   @db.Uuid
+  source                 Source                   @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+  canonical              String                   @unique
+  original               String
+  title                  String
+  normalized             String
+  author                 String?
+  published              DateTime?
+  modified               DateTime?
+  language               String
+  description            String?
+  keywords               String[]
+  category               String
+  content                String?
+  hash                   String
+  status                 String
+  scraped                DateTime
+  articleVersion         ArticleVersion[]
+  articleEmbedding       ArticleEmbedding?
+  newsClusterArticle     NewsClusterArticle?
+  articleSyllabusMapping ArticleSyllabusMapping[]
+  articleRelevanceScore  ArticleRelevanceScore?
+  articleSummary         ArticleSummary?
+  articlePyqMapping      ArticlePyqMapping[]
+  practiceMcq            PracticeMcq[]
+  mainsQuestion          MainsQuestion[]
+  aiProcessingLog        AiProcessingLog[]
+
+  @@index([sourceId])
+  @@index([hash])
+  @@index([normalized])
+  @@index([status, published, id])
+  @@map("articles")
+}
+
+model ArticleVersion {
+  id        String   @id @default(uuid()) @db.Uuid
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  articleId String   @db.Uuid
+  article   Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  hash      String
+  snapshot  Json
+
+  @@unique([articleId, hash])
+  @@index([articleId])
+  @@map("article_versions")
+}
+
+model ArticleEmbedding {
+  id        String                      @id @default(uuid()) @db.Uuid
+  createdAt DateTime                    @default(now())
+  updatedAt DateTime                    @updatedAt
+  articleId String                      @unique @db.Uuid
+  article   Article                     @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  model     String
+  vector    Unsupported("vector(384)")?
+
+  @@map("article_embeddings")
+}
+
+model NewsClusterArticle {
+  id        String      @id @default(uuid()) @db.Uuid
+  createdAt DateTime    @default(now())
+  updatedAt DateTime    @updatedAt
+  articleId String      @unique @db.Uuid
+  article   Article     @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  clusterId String      @db.Uuid
+  cluster   NewsCluster @relation(fields: [clusterId], references: [id], onDelete: Cascade)
+  primary   Boolean
+
+  @@index([clusterId])
+  @@map("news_cluster_articles")
+}
+
+model SyllabusVersion {
+  id            String          @id @default(uuid()) @db.Uuid
+  createdAt     DateTime        @default(now())
+  updatedAt     DateTime        @updatedAt
+  version       String          @unique
+  url           String
+  syllabusTopic SyllabusTopic[]
+
+  @@map("syllabus_versions")
+}
+
+model SyllabusTopic {
+  id                     String                      @id @default(uuid()) @db.Uuid
+  createdAt              DateTime                    @default(now())
+  updatedAt              DateTime                    @updatedAt
+  versionId              String                      @db.Uuid
+  version                SyllabusVersion             @relation(fields: [versionId], references: [id], onDelete: Cascade)
+  examStage              String
+  paper                  String
+  subject                String
+  topic                  String
+  subtopic               String
+  statement              String
+  keywords               String[]
+  vector                 Unsupported("vector(384)")?
+  articleSyllabusMapping ArticleSyllabusMapping[]
+  previousYearQuestion   PreviousYearQuestion[]
+
+  @@unique([versionId, paper, subtopic])
+  @@index([versionId])
+  @@map("syllabus_topics")
+}
+
+model ArticleSyllabusMapping {
+  id         String        @id @default(uuid()) @db.Uuid
+  createdAt  DateTime      @default(now())
+  updatedAt  DateTime      @updatedAt
+  articleId  String        @db.Uuid
+  article    Article       @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  topicId    String        @db.Uuid
+  topic      SyllabusTopic @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  similarity Float
+
+  @@unique([articleId, topicId])
+  @@index([articleId])
+  @@index([topicId])
+  @@map("article_syllabus_mappings")
+}
+
+model ArticleRelevanceScore {
+  id         String   @id @default(uuid()) @db.Uuid
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  articleId  String   @unique @db.Uuid
+  article    Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  score      Int
+  prelims    Int
+  mains      Int
+  confidence Float
+  importance String
+  reason     String
+  breakdown  Json
+  model      String
+
+  @@index([score])
+  @@map("article_relevance_scores")
+}
+
+model ArticleSummary {
+  id        String   @id @default(uuid()) @db.Uuid
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  articleId String   @unique @db.Uuid
+  article   Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  payload   Json
+  model     String
+
+  @@map("article_summaries")
+}
+
+model PreviousYearQuestion {
+  id                String                      @id @default(uuid()) @db.Uuid
+  createdAt         DateTime                    @default(now())
+  updatedAt         DateTime                    @updatedAt
+  year              Int
+  examStage         String
+  paper             String
+  number            Int
+  text              String
+  options           String[]
+  answer            String?
+  marks             Float
+  subject           String
+  topicId           String                      @db.Uuid
+  topic             SyllabusTopic               @relation(fields: [topicId], references: [id], onDelete: Cascade)
+  url               String
+  vector            Unsupported("vector(384)")?
+  articlePyqMapping ArticlePyqMapping[]
+
+  @@unique([year, examStage, paper, number])
+  @@index([topicId])
+  @@map("previous_year_questions")
+}
+
+model ArticlePyqMapping {
+  id         String               @id @default(uuid()) @db.Uuid
+  createdAt  DateTime             @default(now())
+  updatedAt  DateTime             @updatedAt
+  articleId  String               @db.Uuid
+  article    Article              @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  pyqId      String               @db.Uuid
+  pyq        PreviousYearQuestion @relation(fields: [pyqId], references: [id], onDelete: Cascade)
+  similarity Float
+
+  @@unique([articleId, pyqId])
+  @@index([articleId])
+  @@index([pyqId])
+  @@map("article_pyq_mappings")
+}
+
+model PracticeMcq {
+  id          String   @id @default(uuid()) @db.Uuid
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  articleId   String   @db.Uuid
+  article     Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  payload     Json
+  answer      Int
+  fingerprint String   @unique
+
+  @@index([articleId])
+  @@map("practice_mcqs")
+}
+
+model MainsQuestion {
+  id          String   @id @default(uuid()) @db.Uuid
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  articleId   String   @db.Uuid
+  article     Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  payload     Json
+  fingerprint String   @unique
+
+  @@index([articleId])
+  @@map("mains_questions")
+}
+
+model ProcessingJob {
+  id        String   @id @default(uuid()) @db.Uuid
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  run       String   @unique
+  stage     String
+  status    String
+  attempts  Int
+
+  @@map("processing_jobs")
+}
+
+model AiProcessingLog {
+  id        String   @id @default(uuid()) @db.Uuid
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  articleId String   @db.Uuid
+  article   Article  @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  model     String
+  stage     String
+  status    String
+
+  @@index([articleId])
+  @@map("ai_processing_logs")
+}
+
+model DailyCompilation {
+  id        String   @id @default(uuid()) @db.Uuid
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  start     DateTime @unique
+  end       DateTime
+  payload   Json
+
+  @@map("daily_compilations")
+}
+
+model WeeklyCompilation {
+  id        String   @id @default(uuid()) @db.Uuid
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  start     DateTime @unique
+  end       DateTime
+  payload   Json
+
+  @@map("weekly_compilations")
+}
+
+model MonthlyCompilation {
+  id        String   @id @default(uuid()) @db.Uuid
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  start     DateTime @unique
+  end       DateTime
+  payload   Json
+
+  @@map("monthly_compilations")
+}

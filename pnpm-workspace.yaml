@@ -1,0 +1,4 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+onlyBuiltDependencies: [prisma, '@prisma/client', '@prisma/engines', sharp, esbuild, onnxruntime-node]

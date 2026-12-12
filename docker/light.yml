@@ -1,0 +1,5 @@
+services:
+  api:
+    environment: {LIGHT: "true"}
+  worker:
+    environment: {LIGHT: "true", CONCURRENCY: "1"}

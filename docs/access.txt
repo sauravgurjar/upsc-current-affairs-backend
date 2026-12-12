@@ -1,0 +1,30 @@
+www.drishtiias.com/robots.txt 200 https://www.drishtiias.com/robots.txt
+www.drishtiias.com/hindi 200 https://www.drishtiias.com/hindi/
+visionias.in/robots.txt 503 https://visionias.in/robots.txt
+visionias.in 200 https://visionias.in/
+www.insightsonindia.com/robots.txt 200 https://www.insightsonindia.com/robots.txt
+www.insightsonindia.com 200 https://www.insightsonindia.com/
+indianexpress.com/robots.txt 200 https://indianexpress.com/robots.txt
+indianexpress.com/section/upsc-current-affairs/ 200 https://indianexpress.com/section/upsc-current-affairs/
+pib.gov.in/robots.txt 200 https://www.pib.gov.in/robots.txt
+pib.gov.in 200 https://www.pib.gov.in/index.aspx?reg=48&lang=2
+prsindia.org/robots.txt 200 https://prsindia.org/robots.txt
+prsindia.org 200 https://prsindia.org/
+www.rbi.org.in/robots.txt 418 https://www.rbi.org.in/robots.txt
+www.rbi.org.in 200 https://www.rbi.org.in/
+www.isro.gov.in/robots.txt 404 https://www.isro.gov.in/robots.txt
+www.isro.gov.in 200 https://www.isro.gov.in/
+www.mea.gov.in/robots.txt 200 https://www.mea.gov.in/robots.txt
+www.mea.gov.in 200 https://www.mea.gov.in/
+www.niti.gov.in/robots.txt 200 https://www.niti.gov.in/robots.txt
+www.niti.gov.in 200 https://www.niti.gov.in/
+moef.gov.in/robots.txt 200 https://moef.gov.in/robots.txt
+moef.gov.in failed
+sansadtv.nic.in/robots.txt failed
+sansadtv.nic.in failed
+finmin.gov.in/robots.txt failed
+finmin.gov.in failed
+www.mospi.gov.in/robots.txt 200 https://www.mospi.gov.in/robots.txt
+www.mospi.gov.in 200 https://www.mospi.gov.in/
+www.indiabudget.gov.in/robots.txt 404 https://www.indiabudget.gov.in/robots.txt
+www.indiabudget.gov.in 200 https://www.indiabudget.gov.in/
